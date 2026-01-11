@@ -1,0 +1,166 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Inter',sans-serif;
+}
+.slider{
+    width: -100%;
+    height: -10vh;
+}
+.slider-background{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(80%);
+}
+.slider-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+h1{
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 300;
+}
+h2{
+    font-size: 3rem;
+}
+p{
+    font-size: 1.5rem;
+    line-height: 1.5em;
+}
+.section{
+    padding: 100px 0;
+}
+.boxed{
+    max-width: 1280px;
+    margin-inline: auto;
+}
+.flex{
+    display: flex;
+}
+.dark{
+    background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6) ) ,url(../IMG/TSB.png);
+    background-size: cover;
+    background-position-y: 50%;
+    color: #fff;
+}
+.w40{
+    width: 40%;
+}
+.w60{
+    width: 60%;
+}
+.text-center{
+    text-align: center;
+}
+.w25{
+    width: 25%;
+}
+.w32{
+    width: 32%;
+}
+
+.text-center{
+    text-align: center;
+}
+.space-between{
+    justify-content: space-between;
+}
+.gap20{
+    gap: 20px;
+}
+
+.wrap{
+    flex-wrap: wrap;
+}
+.skill{
+    background: #fff;
+    border-radius: 15px;
+}
+.skill img{
+    margin-top: 10px;
+    height: 100px;
+    aspect-ratio: 1/1;
+    object-fit: contain;
+}
+.skill h3{
+    margin-top: 10px;
+    color: #333;
+}
+.realisation{
+    height: auto;
+    aspect-ratio: 1/1;
+    position: relative;
+}
+
+.realisation h3{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    width: max-content;
+    opacity: 0;
+    transition: .4s ease;
+
+}
+
+
+.realisation a{
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-decoration: none;
+    color: #fff;
+
+}
+.realisation img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(40%);
+    transition: .4s ease;
+}
+
+.realisation:hover  img{
+    filter: brightness(60%);
+    
+}
+
+
+
+.realisation:hover h3{
+    opacity: 1;
+}
+
+.icon{
+    display: block;
+}
+
+.label{
+    display: block;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 10px 0;
+    font-size: 1.5rem;
+}
+
+.value{
+    display: block;
+    font-size: 1.5rem;
+}
+.contact{
+    border: 2px dashed #fff;
+    border-radius: 15px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
